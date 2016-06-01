@@ -21,6 +21,8 @@ export CXX=$(which g++)
 
 `
 ## Should be next to the git clone of NamicExternalProjects
+
 mkdir -p NEP-11 
+
 CC=$(which gcc) CXX=$(which g++) cmake -DCMAKE_CXX_STANDARD:STRING=11 -DTBB_ROOT:PATH=/Shared/pinc/sharedopt/20160115/RHEL6/tbb44_20151115oss/ ../NAMICExternalProjects/
 `
