@@ -26,7 +26,7 @@ The following instructions work on 2016-06-01,  Before building NEP, you will ne
 4. In terminal, type `bash $filename`
 5. Open your .bashrc file and add the cmake installation to $PATH as follows:
 
-`PATH=$cmakedirectory:$PATH`
+`PATH=$cmakebindirectory:$PATH`
 
 6. Update the version of your .bashrc file that is being used by your terminal session using the following command:
 
