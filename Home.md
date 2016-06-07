@@ -13,9 +13,27 @@ The following instructions work on 2016-06-01,  Before building NEP, you will ne
 5. Follow the on-screen commands and allow the program to build. This will take a few minutes. 
 
 ### Configure Anaconda to use Python version 2.7
+1. Create a python 2.7 environment using anaconda
+`conda create --name py27 python=2.7`
+2. Activate the python 2.7 environment that you created. 
+`source activate py27`
+
+3. To check whether you have the correct version running, use the following command:
+`python --version`
 
 ### Additional Python Libraries
-
+1. Use pip to install docopt
+`pip install docopt`
+2. Use pip to install future
+`pip install future`
+3. Use pip to install prov
+`pip install prov`
+4. Use pip to install nipype
+`pip install nipype`
+*Alternatively:* If nipype fails to find the correct shared libraries, you can instead install it with the following commands:
+`git clone git://github.com/nipy/nipype.git`
+`cd nipype`
+`easy_install nipype`
 
 
 ### Intel Threading Building Blocks (TBB)
