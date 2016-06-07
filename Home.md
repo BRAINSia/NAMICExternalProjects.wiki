@@ -5,16 +5,16 @@ These notes are intended to help build NamicExternalProjects (NEP).  NEP is a fa
 ## NEON
 The following instructions work on 2016-06-01,  Before building NEP, you will need to install several dependencies and ensure that you are using an up-to-date version of cmake and the gcc compiler. 
 
-## Anaconda
+### Anaconda
 1. Go to [Anaconda's download page](https://www.continuum.io/downloads) and find the Linux x86 64-bit distribution of the desired version (2.7 is recommended, but 3.4 should also work)
 2. Right click on the download link and select "copy link location"
 3. In terminal, type `wget $downloadpath` where $downloadpath is the pasted link location.
 4. In terminal, type `bash $filename`
 5. Follow the on-screen commands and allow the program to build. This will take a few minutes. 
 
-# Configure Anaconda to use Python version 2.7
+### Configure Anaconda to use Python version 2.7
 
-# Additional Python Libraries
+### Additional Python Libraries
 
 
 
