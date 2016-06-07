@@ -18,14 +18,14 @@ The following instructions work on 2016-06-01,  Before building NEP, you will ne
 
 
 
-## Intel Threading Building Blocks (TBB)
+### Intel Threading Building Blocks (TBB)
 1. Go to https://www.threadingbuildingblocks.org/download and find the Linux distribution of the desired version (4.4 or greater)
 2. Right click on the download link and select "copy link location"
 3. In terminal, type `wget $downloadpath` where $downloadpath is the pasted link location.
 4. Unzip the downloaded file using the `tar -xzf $filename` command
 
 
-## CMake
+### CMake
 1. Go to https://cmake.org/download/ and find the Linux x86_64 distribution of the desired version (3.2 or later)
 2. Right click on the download link for the '.sh' file and select "copy link location"
 3. In terminal, type `wget $downloadpath` where $downloadpath is the pasted link location.
@@ -38,7 +38,7 @@ The following instructions work on 2016-06-01,  Before building NEP, you will ne
 
 `source ~/.bashrc`
 
-## GCC
+### GCC
 In order to build NEP, you will need to use a more recent version than the default gcc compiler on NEON. In order to use a newer version, edit your .bashrc file to include the following:
 `module load gcc/4.8.2`
 `export CC=$(which gcc)`
@@ -50,7 +50,7 @@ Then, update the version of your .bashrc file that is being used by your termina
 
 
 
-## NamicExternalProjects
+### NamicExternalProjects
 
 1. In terminal, type 'git clone https://github.com/BRAINSia/NAMICExternalProjects.git' to download the necessary files
 2. Create a build folder and cd into it with the following commands:
@@ -61,7 +61,7 @@ Then, update the version of your .bashrc file that is being used by your termina
 `CC=$(which gcc) CXX=$(which g++) cmake -DCMAKE_CXX_STANDARD:STRING=11 
 -DTBB_ROOT:PATH=${TBB_UNCOMPRESS_DIRCTORY}/tbb44_20151115oss/ ../NAMICExternalProjects/`
 
-#OPTIONAL: You may be able to use one of the processing nodes, rather than the head node in order to compile the project in parallel using the following commands:
+**OPTIONAL:** You may be able to use one of the processing nodes, rather than the head node in order to compile the project in parallel using the following commands:
 
 `qlogin -pe smp 16 -q UI`
 `make -j 16`
