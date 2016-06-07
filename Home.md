@@ -12,6 +12,12 @@ The following instructions work on 2016-06-01,  Before building NEP, you will ne
 4. In terminal, type `bash $filename`
 5. Follow the on-screen commands and allow the program to build. This will take a few minutes. 
 
+# Configure Anaconda to use Python version 2.7
+
+# Additional Python Libraries
+
+
+
 ## Intel Threading Building Blocks (TBB)
 1. Go to https://www.threadingbuildingblocks.org/download and find the Linux distribution of the desired version (4.4 or greater)
 2. Right click on the download link and select "copy link location"
